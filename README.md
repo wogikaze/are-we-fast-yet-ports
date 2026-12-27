@@ -2,19 +2,26 @@
 
 [Are We Fast Yet](https://github.com/smarr/are-we-fast-yet) of Stefan Marr compares
 compilers by programs that do the same work in the same way in each language. Here are
-ports to languages that the original does not have, translated by Claude from the
-JavaScript of commit `18be356`.
+12 of its 14 benchmarks in four languages that the original does not have, translated by
+Claude from the JavaScript of commit `18be356`. DeltaBlue and Richards are not here,
+since no open license for them was found.
 
-- [moonbit](moonbit/README.md): 12 of the 14 benchmarks. DeltaBlue and Richards are not
-  here, since no open license for them was found.
+| Folder | Built with |
+| --- | --- |
+| [rust](rust/README.md) | rustc 1.90.0 |
+| [go](go/README.md) | Go 1.27.5 |
+| [zig](zig/README.md) | Zig 0.17.1 |
+| [moonbit](moonbit/README.md) | moon 0.1.20261218 |
 
-`sh moonbit/build.sh` makes `moonbit/harness`, which takes the same arguments as the
+`sh FOLDER/build.sh` makes `FOLDER/harness`, which takes the same arguments as the
 harnesses of the original and prints the same lines:
 
 ```sh
-moonbit/harness Sieve 1 3000
+sh rust/build.sh
+rust/harness Sieve 1 3000
 ```
 
-It checks each answer as the original does and ends with 1 at a wrong one.
+It checks each answer as the original does and ends with 1 at a wrong one. The README of
+each folder lists the flags and where the port differs from the original.
 
 The notices of the originals are in [LICENSE.txt](LICENSE.txt).
