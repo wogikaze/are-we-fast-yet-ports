@@ -10,3 +10,4 @@ PATH="$PATH:$HOME/.moon/bin"
 } > "$dir/rap.mbt"
 moon -C "$dir" build --target native --release
 cp "$dir/_build/native/release/build/harness.exe" "$dir/harness"
+echo "$(moon version | head -n 1), --release" > "$dir/version"

@@ -21,7 +21,9 @@ sh rust/build.sh
 rust/harness Sieve 1 3000
 ```
 
-It checks each answer as the original does and ends with 1 at a wrong one. The README of
-each folder lists the flags and where the port differs from the original.
+The build also writes the compiler and its flags to `FOLDER/version`.
+
+The harness checks each answer as the original does and ends with 1 at a wrong one. The
+README of each folder lists the flags and where the port differs from the original.
 
 The notices of the originals are in [LICENSE.txt](LICENSE.txt).

@@ -1,4 +1,5 @@
 /*/harness
+/*/version
 /moonbit/_build/
 /moonbit/rap.mbt
 /zig/.zig-cache/
